@@ -8,6 +8,9 @@ include device/ayn/cq8725s-common/BoardConfigCommon.mk
 
 DEVICE_PATH := device/ayn/odin3
 
+# DTBO
+TARGET_MERGE_DTBOS_WILDCARD := *ayn-odin3-overlay*
+
 # Properties
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
