@@ -16,6 +16,23 @@
       "message": "Squash",
       "revId": "45c8afa13cce5b302268fa39ddac23459a7aa81b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52bd203a_a312f3ed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29242
+      },
+      "writtenOn": "2026-10-15T18:45:34Z",
+      "side": 1,
+      "message": "I would just squash this into initial overlay commit.",
+      "revId": "45c8afa13cce5b302268fa39ddac23459a7aa81b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
