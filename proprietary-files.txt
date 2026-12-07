@@ -85,4 +85,3 @@ vendor/lib64/hw/fingerprint.focaltech.default.so:vendor/lib64/hw/fingerprint.qco
 
 # Sensors
 vendor/etc/sensors/config/pakala_qmc6308_0.json
-vendor/etc/sensors/config/pakala_qmi8658_0.json
